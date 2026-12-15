@@ -1,0 +1,494 @@
+/* loads the two fonts from Google: Oswald (tall headings) and Raleway (normal text) */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Raleway:wght@400;500;700&display=swap');
+
+/* BASICS */
+/* makes padding stay inside a box's width, so a 495px box stays 495px */
+* {
+    box-sizing: border-box;
+}
+
+/* this sets the whole page to have default values so no more individual changes */
+body {
+    margin: 0px;
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    color: #312a26;
+}
+
+/* This sets all links to look clean */
+a {
+    color: #312a26;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* keeps the content 1020px wide and in the middle of the page */
+.container {
+    width: 1020px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* put this after floated boxes so the next part starts on a new line */
+.clear {
+    clear: both;
+}
+
+/* pushes a box to the left side */
+.left {
+    float: left;
+}
+
+/* pushes a box to the right side */
+.right {
+    float: right;
+}
+
+/* HEADER */
+/* space above and below the logo and menu */
+.header {
+    padding: 20px 0px;
+}
+
+/* the "COFFEE BEAN" logo at the top left */
+.logo {
+    color: #96746b;
+    text-transform: uppercase;
+    font-family: 'Oswald', sans-serif;
+    float: left;
+    font-size: 28px;
+    margin: 0px;
+    font-weight: bold;
+}
+
+/* the menu goes to the right, pushed down a bit to line up with the logo */
+.menu {
+    float: right;
+    margin: 0px;
+    margin-top: 12px;
+}
+
+/* makes the menu items sit side by side instead of stacking */
+.menu li {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+/* size of the menu words */
+.menu a {
+    font-size: 13px;
+}
+
+/* BANNER */
+/* the big coffee sack photo at the top */
+.banner {
+    background: #19100F url('Pics/banner-bg.jpg') no-repeat right center;
+    background-size: cover;
+    height: 560px;
+    padding-top: 215px; /* pushes the text down to the middle */
+}
+
+/* the big "UNIQUELY FRESH TASTE" title (the "Uniquely" part is gold) */
+.banner h1 {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    color: #c7a17a;
+    font-size: 56px;
+    margin: 0px;
+    letter-spacing: 1px;
+}
+
+/* makes "Fresh Taste" brown */
+.brown {
+    color: #96746b;
+}
+
+/* the small white line under the title */
+.banner p {
+    color: #fff;
+    margin: 8px 0px 22px;
+}
+
+/* the dark "Learn More" button */
+.btn-dark {
+    display: inline-block; /* lets a link have padding like a box */
+    background-color: #312a26;
+    color: #fff;
+    padding: 12px 14px;
+    font-size: 13px;
+}
+
+/* ADS (photo boxes with text) */
+/* space above the photo boxes */
+.ads {
+    margin-top: 55px;
+}
+
+/* the size and look shared by all 6 photo boxes */
+.ad {
+    width: 495px;   /* 2 boxes = 990px, the leftover 30px is the gap */
+    height: 290px;
+    margin-bottom: 30px;
+    padding: 90px 50px; /* pushes the text down and in from the left */
+    background-size: cover;
+    background-position: center center;
+}
+
+/* which photo each box uses */
+.ad1 { background-image: url('Pics/ads-img1.jpg'); }
+.ad2 { background-image: url('Pics/ads-img2.jpg'); }
+.ad3 { background-image: url('Pics/ads-img3.jpg'); }
+.ad4 { background-image: url('Pics/ads-img4.jpg'); }
+.ad5 { background-image: url('Pics/ads-img5.jpg'); }
+.ad6 { background-image: url('Pics/ads-img6.jpg'); }
+
+/* the white titles on the photo boxes, with a shadow so they're easy to read */
+.ad h2 {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    color: #fff;
+    font-size: 28px;
+    margin: 0px 0px 8px;
+    text-shadow: 2px 2px 4px #312a26;
+}
+
+/* the underlined "READ MORE" links */
+.ad a {
+    color: #fff;
+    font-size: 13px;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-shadow: 1px 1px 3px #312a26;
+}
+
+/* SECTION TITLES */
+/* space above each big section */
+.section {
+    margin-top: 60px;
+}
+
+/* the centered title box with the gold line under it */
+.title {
+    text-align: center;
+    width: 255px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid #c7a17a;
+}
+
+/* the small gold "What happens here" line */
+.title p {
+    color: #c7a17a;
+    font-style: italic;
+    font-size: 12px;
+    margin: 0px;
+}
+
+/* the section name, like "COFFEE HOUSE MERCHANDISE" */
+.title h3 {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    font-size: 18px;
+    margin: 4px 0px 0px;
+    color: #312a26;
+}
+
+/* PRODUCTS (4 per row: 4 x 246px + 3 x 12px gaps = 1020px) */
+/* each product box sits side by side with a gap after it */
+.product {
+    float: left;
+    width: 246px;
+    margin-right: 12px;
+    margin-bottom: 15px;
+}
+
+/* the 4th product in a row has no gap, so the row fits */
+.product.last {
+    margin-right: 0px;
+}
+
+/* the product photo box, same height for all products */
+.product-img {
+    height: 290px;
+    background-size: cover;
+    background-position: center center;
+}
+
+/* which photo each product uses */
+.merch1 { background-image: url('Pics/merch-img1.jpg'); }
+.merch2 { background-image: url('Pics/merch-img2.jpg'); }
+.merch3 { background-image: url('Pics/merch-img3.jpg'); }
+.merch4 { background-image: url('Pics/merch-img4.jpg'); }
+.merch5 { background-image: url('Pics/merch-img5.jpg'); }
+.merch6 { background-image: url('Pics/merch-img6.jpg'); }
+.merch7 { background-image: url('Pics/merch-img7.jpg'); }
+.merch8 { background-image: url('Pics/merch-img8.jpg'); }
+.merch9 { background-image: url('Pics/merch-img9.jpg'); }
+.merch10 { background-image: url('Pics/merch-img10.jpg'); }
+.merch11 { background-image: url('Pics/merch-img11.jpg'); }
+.merch12 { background-image: url('Pics/merch-img12.jpg'); }
+
+/* the product name */
+.product h4 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 15px;
+    margin: 8px 0px 0px;
+}
+
+/* the small stars under the name */
+.stars {
+    font-size: 9px;
+    margin: 0px;
+    letter-spacing: 1px;
+}
+
+/* the price */
+.price {
+    font-size: 13px;
+    margin: 2px 0px 0px;
+}
+
+/* DISCOUNT BANNER */
+/* the coffee cups photo with the text in the middle */
+.discount {
+    background-image: url('Pics/discount-img.jpg');
+    background-size: cover;
+    background-position: center center;
+    height: 290px;
+    margin-top: 45px;
+    padding-top: 90px; /* pushes the text down */
+    text-align: center;
+}
+
+/* the small italic "We brew them fresh daily" line */
+.small {
+    color: #fff;
+    font-style: italic;
+    margin: 0px;
+}
+
+/* the big "MEMBER'S DISCOUNTS UP TO 40%" title */
+.discount h2 {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    color: #fff;
+    font-size: 28px;
+    margin: 4px 0px 18px;
+    text-shadow: 2px 2px 4px #312a26;
+}
+
+/* the light "View Products" button */
+.btn-gray {
+    display: inline-block;
+    background-color: #f2f2f2;
+    color: #312a26;
+    padding: 9px 12px;
+    font-size: 13px;
+}
+
+/* RESERVATION FORM */
+/* the two grey boxes (2 x 505px = 1010px, the leftover 10px is the gap) */
+.form-box {
+    width: 505px;
+    height: 510px; /* same height so both boxes line up */
+    background-color: #f2f2f2;
+    padding: 25px;
+}
+
+/* puts each label on its own line above its input box */
+.form-box label {
+    display: block;
+    font-weight: bold;
+    font-size: 13px;
+    margin: 12px 0px 8px;
+}
+
+/* the white input boxes, filling the full width of the grey box */
+.field {
+    width: 100%;
+    border: 1px solid #fff;
+    background-color: #fff;
+    padding: 10px;
+    font-family: 'Raleway', sans-serif;
+    font-size: 11px;
+    color: #312a26;
+}
+
+/* centered bold headings like "Reservation Details" */
+.form-heading {
+    text-align: center;
+    font-weight: bold;
+}
+
+/* labels next to the radio buttons and checkbox stay on the same line */
+.form-box .inline-label {
+    display: inline;
+    margin: 0px 6px 0px 2px;
+}
+
+/* centers the Morning / Afternoon / Night buttons */
+.radios {
+    text-align: center;
+}
+
+/* the "PAYMENT" heading */
+.payment-title {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-align: center;
+    margin: 15px 0px 0px;
+}
+
+/* centers the card logos picture */
+.cards {
+    text-align: center;
+    margin: 4px 0px;
+}
+
+/* size of the "I agree" text */
+.agree {
+    font-size: 13px;
+}
+
+/* the gold "SEND" button across the full width */
+.btn-send {
+    width: 100%;
+    background-color: #c7a17a;
+    border: 1px solid #c7a17a;
+    padding: 12px;
+    font-family: 'Raleway', sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 11px;
+}
+
+/* FOOTER */
+/* the coffee beans photo behind the footer, all text white */
+.footer {
+    background-image: url('Pics/footer-img.jpg');
+    background-size: cover;
+    background-position: center center;
+    margin-top: 55px;
+    color: #fff;
+}
+
+/* space above and below the footer columns */
+.footer-dark {
+    padding: 45px 0px 35px;
+}
+
+/* the 4 footer columns side by side (4 x 240px + 3 x 20px gaps = 1020px) */
+.col {
+    float: left;
+    width: 240px;
+    margin-right: 20px;
+    font-size: 12px;
+}
+
+/* the last column has no gap, so all 4 fit */
+.col.last {
+    margin-right: 0px;
+}
+
+/* the column headings, like "OPENING HOURS" */
+.col h5 {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    font-size: 15px;
+    margin: 0px 0px 15px;
+}
+
+/* extra space above "THE LAST STANDARD POST" only */
+.col h5.space-top {
+    margin-top: 20px;
+}
+
+/* removes the default space between lines so they sit close together */
+.col p {
+    margin: 0px;
+}
+
+/* the opening hours table, with no gaps between cells */
+.hours {
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+/* small space around each table cell, text lined up on the left */
+.hours th,
+.hours td {
+    padding: 0px 3px;
+    text-align: left;
+}
+
+/* the post titles and location names */
+.col .post {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 500;
+    margin-top: 4px;
+}
+
+/* gold text for dates, contact info and addresses */
+.gold {
+    color: #c7a17a;
+}
+
+/* the white search box */
+.search-box {
+    width: 160px;
+    border: 1px solid #fff;
+    padding: 8px;
+    float: left;
+}
+
+/* the gold "SEARCH" button, right next to the search box */
+.search-btn {
+    background-color: #c7a17a;
+    border: 1px solid #c7a17a;
+    padding: 8px 12px;
+    font-weight: bold;
+    font-size: 11px;
+    text-transform: uppercase;
+    float: left;
+}
+
+/* BOTTOM BAR */
+/* the dark strip at the very bottom */
+.bottom-bar {
+    background-color: #19100F;
+    color: #fff;
+    padding: 12px 0px;
+}
+
+/* removes the default space around the text in the bottom bar */
+.bottom-bar p {
+    margin: 0px;
+}
+
+/* the "COFFEE BEAN" logo on the left */
+.bottom-logo {
+    float: left;
+    width: 340px;
+    padding-left: 130px;
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* the copyright text on the right */
+.copyright {
+    float: right;
+    width: 340px;
+    text-align: right;
+    font-size: 13px;
+    padding-top: 3px;
+}
+
+/* the 3 social media icons in the middle */
+.icons {
+    text-align: center;
+}
